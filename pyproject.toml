@@ -19,7 +19,7 @@ dev = [
   "black==26.10.1",
   "isort==9.0.2",
   "mypy==2.4.1",
-  "pyproject-fmt==2.31.2",
+  "pyproject-fmt==2.31.3",
   "pytest==9.2",
   "ruff==0.17.6",
   "zizmor==1.33.1",
@@ -35,7 +35,7 @@ format = { composite = [
   "format-ruff",
   "format-isort",
   "format-pyproject",
-  "format-package-json"
+  "format-package-json",
 ] }
 format-black = "black src"
 format-isort = "isort src"
@@ -53,7 +53,7 @@ lint = { composite = [
   "lint-package-json",
   "lint-yml",
   "lint-zizmor",
-  "lint-mypy"
+  "lint-mypy",
 ] }
 lint-black = "black --check --diff src"
 lint-exact-versions = "pnpm run lint-exact-versions"
