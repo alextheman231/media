@@ -30,8 +30,8 @@
   "devDependencies": {
     "@alextheman/eslint-plugin": "5.18.9",
     "alex-c-line": "2.19.1",
-    "eslint": "10.16.0",
+    "eslint": "10.17.0",
     "husky": "9.1.7",
-    "oxfmt": "0.81.0"
+    "oxfmt": "0.82.0"
   }
 }
