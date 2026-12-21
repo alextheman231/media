@@ -18,10 +18,10 @@ email = "alex.man03888@gmail.com"
 dev = [
   "black==26.12",
   "isort==9.0.2",
-  "mypy==2.4.1",
+  "mypy==2.5",
   "pyproject-fmt==2.31.6",
   "pytest==9.2",
-  "ruff==0.17.7",
+  "ruff==0.17.8",
   "zizmor==1.33.1",
 ]
 
